@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SearchAPP/static/css/main.d84501cd.css",
+    "main.js": "/SearchAPP/static/js/main.88230eb1.js",
+    "static/js/453.183908db.chunk.js": "/SearchAPP/static/js/453.183908db.chunk.js",
+    "index.html": "/SearchAPP/index.html",
+    "main.d84501cd.css.map": "/SearchAPP/static/css/main.d84501cd.css.map",
+    "main.88230eb1.js.map": "/SearchAPP/static/js/main.88230eb1.js.map",
+    "453.183908db.chunk.js.map": "/SearchAPP/static/js/453.183908db.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d84501cd.css",
+    "static/js/main.88230eb1.js"
+  ]
+}
